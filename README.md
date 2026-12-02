@@ -1,6 +1,8 @@
 [![Iliuta Stoica, Senior Frontend Engineer](assets/portfolio-hero.svg)](https://iliutastoica.github.io/)
 
-I build and modernize web applications. I’ve built shared UI for React apps, helped migrate legacy applications to [Next.js](https://iliutastoica.github.io/about/#experience-title), and worked on Node.js backend-for-frontend services.
+I build and modernize web applications, help teams share interfaces, and write services that connect frontends to backend APIs.
+
+Planned a phased Ember-to-Next.js migration, defining routing, middleware, caching and rendering boundaries.
 
 ## Selected work
 
